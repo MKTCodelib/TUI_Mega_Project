@@ -1,3 +1,5 @@
+// Commentary for git push.
+
 use ratatui::{DefaultTerminal, Frame};
 
 fn main() -> color_eyre::Result<()> {
